@@ -1,7 +1,7 @@
 {
-  "version": "2.7.0",
-  "file": "QJF-2.7.0.asar",
-  "sha256": "ed4e1b3aa5708c4838aa81a5554894bc3e8c8a193d3922e20dc4b8d4c1eaf4f9",
-  "zh": "看记录可以自己选从哪一天看到哪一天。",
-  "en": "In History you can pick from which day to which day."
+  "version": "2.8.0",
+  "file": "QJF-2.8.0.asar",
+  "sha256": "f38cb1c9b61a4ba3eb405c5c9b0ce34ed5bfa6ddaac0ad0df3ad1c6e5cf25c7b",
+  "zh": "产品的顺序跟着产品清单排。",
+  "en": "Products follow the order of the product list."
 }
