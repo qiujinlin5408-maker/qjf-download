@@ -1,7 +1,7 @@
 {
-  "version": "2.9.0",
-  "file": "QJF-2.9.0.asar",
-  "sha256": "c9352d9c756514363ef097c7b32ca1133b6082d1b99044cfc48363156c3569e7",
-  "zh": "每个产品都有图片了。",
-  "en": "Every product has a picture."
+  "version": "2.9.1",
+  "file": "QJF-2.9.1.asar",
+  "sha256": "1693cfa0affc05f914fa1540840b287fe7af680f26b2d7419b9f3d7d820cd36f",
+  "zh": "酱料杯和绳子换了新图片。",
+  "en": "New pictures for the sauce cups and the rope."
 }
