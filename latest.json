@@ -1,7 +1,7 @@
 {
-  "version": "2.6.0",
-  "file": "QJF-2.6.0.asar",
-  "sha256": "e2bca48cdd50895eb81c73c9b4eca5172f9414675f3c6c00058ca9dfa720a2fe",
-  "zh": "画面更清爽，看记录可以找日期和产品。",
-  "en": "Cleaner look. Records can be found by date and product."
+  "version": "2.7.0",
+  "file": "QJF-2.7.0.asar",
+  "sha256": "ed4e1b3aa5708c4838aa81a5554894bc3e8c8a193d3922e20dc4b8d4c1eaf4f9",
+  "zh": "看记录可以自己选从哪一天看到哪一天。",
+  "en": "In History you can pick from which day to which day."
 }
