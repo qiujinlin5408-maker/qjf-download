@@ -1,7 +1,7 @@
 {
-  "version": "2.3.0",
-  "file": "QJF-2.3.0.asar",
-  "sha256": "06481b00107511ba90f6c61d52e8c3115573f45b08a66571a5fdaa7df8a358c0",
-  "zh": "加了「更新」按钮。",
-  "en": "Adds an update button."
+  "version": "2.4.0",
+  "file": "QJF-2.4.0.asar",
+  "sha256": "5e6b6dae7d93b250b68c0fc95492ebc0b769b7e38afe65e32b18d1dc876558ef",
+  "zh": "看库存改成列表，快没货会提醒。",
+  "en": "Stock is now a list, with low stock warnings."
 }
